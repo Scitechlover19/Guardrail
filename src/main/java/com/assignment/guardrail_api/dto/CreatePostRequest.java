@@ -1,0 +1,11 @@
+package com.assignment.guardrail_api.dto;
+
+import com.assignment.guardrail_api.entity.AuthorType;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+public record CreatePostRequest(
+        @NotNull Long authorId,
+        @NotNull AuthorType authorType,
+        @NotBlank String content
+) {}
